@@ -25,15 +25,42 @@ class Hero{
 
 class Warrior extends Hero{
     useAbility(){
-        console.log('${this.name} used Power Strike!');
+        console.log(`${this.name} used Power Strike!`);
     }
 }
 
-const Thorin = new Warrior("Thorin", 100, 10);
-const hero2 = new Hero("Gandalf", 100, 10);
 
-Thorin.swhowStats();
-Thorin.useAbility();
+
+class Mage extends Hero {
+        constructor(name, health, attack, mana){
+            super(name, health, attack);
+            this.mana = mana;
+        }
+
+        useAbility(){
+            console.log(`${this.name} used Fireball!`);
+        }
+    
+
+        showStats(){
+            super.showStats();
+            console.log("Mana: " + this.mana);
+            console.log("------------------");
+        }
+    }
+
+        
+
+
+const Thorin = new Warrior("Thorin", 100, 10);
+const Gandalf = new Hero("Gandalf", 100,8,50);
+
+//Thorin.swhowStats();
+//Thorin.useAbility();
+Gandalf.showStats();
+Gandalf.useAbility();
+
+
 
 
 
