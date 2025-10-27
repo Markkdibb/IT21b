@@ -11,7 +11,7 @@
     
             "label": "Person B",
             "Data": [70,80,50,55,75,95],
-            "backgroundColor":"rgba(75,192,192,1)"
+            "backgroundColor":"rgba(85,168,180,12)"
         }
     ]
 }
